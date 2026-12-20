@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.dartbase/
+.runtime/
+demoaufnahme/
+.env
+.env.*
+Dartbase-Pakete.zip
+Dartbase-Windows-x64.zip

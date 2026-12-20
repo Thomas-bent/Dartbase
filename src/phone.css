@@ -1,0 +1,151 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: #f1f4f8;
+  color: #15203b;
+  font:
+    16px system-ui,
+    sans-serif;
+}
+main {
+  max-width: 510px;
+  margin: auto;
+  padding: 18px;
+}
+header,
+.board div {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+header {
+  margin-bottom: 28px;
+  font-size: 21px;
+  letter-spacing: -0.7px;
+}
+span {
+  font-size: 13px;
+  letter-spacing: 0;
+  font-weight: 600;
+}
+.ok {
+  color: #087d51;
+}
+.ok:before {
+  content: "● ";
+  color: #10a571;
+}
+small,
+p,
+.back {
+  font-size: 14px;
+  color: #52617d;
+  line-height: 1.55;
+}
+h1 {
+  font-size: 25px;
+  line-height: 1.2;
+  margin: 4px 0 22px;
+  letter-spacing: -0.7px;
+}
+h2 {
+  font-size: 22px;
+  margin: 12px 0;
+}
+button,
+input {
+  font: inherit;
+  border: 0;
+  border-radius: 12px;
+  min-height: 48px;
+}
+button {
+  cursor: pointer;
+  background: none;
+  font-weight: 650;
+}
+button:disabled,
+fieldset:disabled {
+  opacity: 0.6;
+}
+.board,
+article {
+  background: white;
+  border: 1px solid #dfe5ec;
+  box-shadow: 0 3px 12px #111a3306;
+  border-radius: 17px;
+  width: 100%;
+  margin-bottom: 13px;
+  padding: 18px;
+  text-align: left;
+  color: inherit;
+}
+.board div {
+  margin-bottom: 14px;
+  color: #4842d7;
+}
+.board small {
+  font-weight: 400;
+  margin: 0 4px;
+}
+strong,
+b,
+h1 {
+  overflow-wrap: anywhere;
+}
+fieldset {
+  padding: 0;
+  border: 0;
+  margin: 0;
+  min-width: 0;
+}
+.back {
+  padding: 0;
+  min-height: 32px;
+}
+.setGrid {
+  display: grid;
+  grid-template-columns: 52px repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  align-items: center;
+  text-align: center;
+  margin: 20px 0;
+}
+input {
+  width: 100%;
+  border: 1px solid #bec9dc;
+  background: #f8faff;
+  text-align: center;
+  font-size: 22px;
+}
+.primary {
+  background: #17213e;
+  color: #cefa58;
+  width: 100%;
+  padding: 12px;
+}
+[role="status"] {
+  background: #e2f5ee;
+  color: #11684f;
+  border-radius: 12px;
+  padding: 12px;
+}
+[role="alert"] {
+  color: #a73524;
+}
+.quickScores {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+.quickScores button {
+  background: #e4e9f8;
+  color: #212f58;
+  font-size: 17px;
+  flex: 1;
+  padding: 0 12px;
+  white-space: nowrap;
+}

@@ -1,0 +1,62 @@
+const roster = [
+  ["Lena Weiß", "Night Owl"],
+  ["Jonas Berg", "Bullseye Ben"],
+  ["Aylin Kaya", "The Comet"],
+  ["Felix Wagner", "Blitz"],
+  ["Mira König", "Queen of Hearts"],
+  ["Tom Keller", "Wolfram"],
+  ["Jana Roth", "Red Fox"],
+  ["Noah Braun", "Silverback"],
+  ["Leonie Frank", "Lucky Legs"],
+  ["Emil Krüger", "Thunder"],
+  ["Sara Berger", "Sapphire"],
+  ["Elias Sommer", "The Hammer"],
+  ["Amira Seidel", "Miss Triple"],
+  ["Leon Hartmann", "Ice Man"],
+  ["Nina Hoff", "Red Pepper"],
+  ["Max Lange", "Checkout Max"],
+  ["Luisa Sturm", "Hurricane"],
+  ["Ben Adler", "Eagle Eye"],
+  ["Kira Vogel", "Raven"],
+  ["David Engel", "Double Trouble"],
+  ["Lara Klein", "Starlight"],
+  ["Finn Jäger", "The Hunter"],
+  ["Zoe Wolf", "Moonshot"],
+  ["Niklas Stark", "Iron Arm"],
+  ["Ida Winter", "Frostbite"],
+  ["Tim Fischer", "Captain Fin"],
+  ["Sofia Otto", "La Pantera"],
+  ["Yusuf Demir", "Steel Tip"],
+  ["Maja Fuchs", "Fireball"],
+  ["Jan Richter", "The Judge"],
+  ["Elif Stein", "Wildcard"],
+  ["Paul Brandt", "Phoenix"],
+];
+export function withExample(db) {
+  const id = "example-32-v1";
+  if (db.exampleRemoved || db.list.some((t) => t.id === id)) return db;
+  const example = {
+    id,
+    name: "Beispielturnier · Masters 32",
+    created: Date.now(),
+    mode: "mix",
+    limit: 5,
+    cut: 8,
+    boards: 4,
+    players: roster.map(([name, alias], i) => ({
+      id: "demo-" + i,
+      name,
+      alias,
+    })),
+    tree: [],
+    league: [],
+    finished: false,
+    formats: {
+      liga: { legs: 2, sets: 1 },
+      4: { legs: 3, sets: 1 },
+      2: { legs: 2, sets: 2 },
+      1: { legs: 3, sets: 3 },
+    },
+  };
+  return { ...db, list: [example, ...db.list] };
+}

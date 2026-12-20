@@ -1,0 +1,25 @@
+DARTBASE  |  Windows 10/11 x64
+
+1. Im Explorer auf Dartbase-Windows-x64.zip rechtsklicken und
+   „Alle extrahieren“ wählen. Einen eigenen Ordner unter Dokumente
+   verwenden. Dartbase-Pakete.zip im Ordner unverändert lassen.
+
+2. Dartbase-Start.cmd doppelklicken. Beim ersten Start werden die
+   benötigten Dateien offline in .runtime eingerichtet. Anschließend
+   öffnet sich die App im Browser unter http://127.0.0.1:5181/.
+   „Hier anmelden“ wählen. Das Serverfenster geöffnet lassen.
+
+3. Für einen zweiten Laptop im gleichen privaten WLAN dort die Adresse
+   aus dem Serverfenster öffnen und den angezeigten Code eingeben.
+   Auf dem zweiten Gerät ist keine Installation nötig.
+
+4. Zum Beenden im Serverfenster Strg+C drücken. Zum erneuten Starten
+   wieder Dartbase-Start.cmd benutzen.
+
+Bei Bedarf richtet Dartbase-Installieren.cmd die Dateien separat ein
+oder repariert sie bei gestopptem Server. Es sind keine Administratorrechte
+und keine Internetverbindung erforderlich.
+
+Die Turniere und Spieler liegen im Unterordner .dartbase. Für eine
+Sicherung den Server beenden und diesen Ordner kopieren. Zum Weitergeben
+immer das ursprüngliche ZIP verwenden, damit die eigenen Daten privat bleiben.
